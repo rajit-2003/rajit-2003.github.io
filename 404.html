@@ -8,7 +8,7 @@
   // Single-page apps hosted under this site (e.g. /algoverse/) get their deep links
   // rewritten to /app/?/path so the app's router can restore them.
   (function (l) {
-    var apps = ['algoverse'];
+    var apps = ['algoverse', 'whiteboard'];
     var parts = l.pathname.split('/');
     if (apps.indexOf(parts[1]) !== -1 && parts.length > 2) {
       var base = '/' + parts[1] + '/';
