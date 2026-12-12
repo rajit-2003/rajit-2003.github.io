@@ -120,6 +120,19 @@ h2{font-size:clamp(30px,4vw,42px);font-weight:800}
 .card .foot{margin-top:auto;padding-top:18px;display:flex;gap:16px}
 .card .foot a{font-weight:500;font-size:15px;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 .card .foot a:hover{text-decoration:underline}
+.card .foot a.live{background:var(--accent);color:var(--on-accent);padding:7px 14px;border-radius:7px;transition:transform .2s,box-shadow .2s}
+.card .foot a.live:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px color-mix(in srgb,var(--accent) 35%,transparent)}
+.card .foot{align-items:center}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a:hover{color:var(--accent)}
+.live-pill{display:inline-flex;align-items:center;gap:6px;font:500 12px "JetBrains Mono",monospace;color:var(--ok);border:1px solid color-mix(in srgb,var(--ok) 40%,var(--line));border-radius:999px;padding:2px 9px;white-space:nowrap}
+.live-pill i{width:7px;height:7px;border-radius:50%;background:var(--ok);animation:ping 2.2s infinite}
+.demos{display:flex;align-items:center;flex-wrap:wrap;gap:10px 12px;margin:18px 0 0;padding:14px 18px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.demos>span{font:500 13px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-right:4px}
+.demos a{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--bg);transition:border-color .2s,transform .2s}
+.demos a:hover{border-color:var(--accent);transform:translateY(-2px)}
+.demos a i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
 @media (max-width:900px){.grid{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.grid{grid-template-columns:1fr}}
 
@@ -265,6 +278,13 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mute);fo
   <div><b class="num">97.9%</b><span>field retention in LLM biodata extraction</span></div>
 </div>
 
+<div class="demos" role="group" aria-label="Live demos">
+  <span>Try my projects live</span>
+  <a href="/algoverse/" target="_blank" rel="noopener"><i></i>Algoverse ↗</a>
+  <a href="/rubiks/" target="_blank" rel="noopener"><i></i>Rubik’s Cube Solver ↗</a>
+  <a href="/whiteboard/" target="_blank" rel="noopener"><i></i>Real-Time Whiteboard ↗</a>
+</div>
+
 <main id="main">
 
 <section id="work">
@@ -332,7 +352,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mute);fo
   <p class="intro">Algorithms and real-time systems. All three are live, and the code is on GitHub.</p>
   <div class="grid">
     <article class="card">
-      <h3>Algoverse</h3>
+      <div class="card-top"><h3><a href="/algoverse/" target="_blank" rel="noopener">Algoverse</a></h3><span class="live-pill"><i></i>Live</span></div>
       <p class="ctx">DSA search engine</p>
       <p class="sum">One place to search coding problems and learn the algorithms behind them.</p>
       <ul class="pts">
@@ -341,10 +361,10 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mute);fo
         <li>Scheduled GitHub Actions keep the dataset fresh; Vercel serverless APIs fetch solve stats</li>
       </ul>
       <ul class="tags"><li>React</li><li>TypeScript</li><li>Python</li><li>Vercel</li><li>OAuth</li></ul>
-      <div class="foot"><a href="/algoverse/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/rajit-2003/Algoverse-DSA-BASED-SEARCH-ENGINE-" target="_blank" rel="noopener">Source →</a></div>
+      <div class="foot"><a class="live" href="/algoverse/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/rajit-2003/Algoverse-DSA-BASED-SEARCH-ENGINE-" target="_blank" rel="noopener">Source →</a></div>
     </article>
     <article class="card">
-      <h3>Rubik’s Cube Solver</h3>
+      <div class="card-top"><h3><a href="/rubiks/" target="_blank" rel="noopener">Rubik’s Cube Solver</a></h3><span class="live-pill"><i></i>Live</span></div>
       <p class="ctx">C++ · heuristic search</p>
       <p class="sum">Finds a move sequence that solves any scrambled cube.</p>
       <ul class="pts">
@@ -353,10 +373,10 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mute);fo
         <li>Prunes redundant moves and repeated states to keep the search tractable</li>
       </ul>
       <ul class="tags"><li>C++</li><li>IDA*</li><li>Pattern DBs</li><li>CMake</li></ul>
-      <div class="foot"><a href="/rubiks/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/rajit-2003/Rubrick_Cube_Solver" target="_blank" rel="noopener">Source →</a></div>
+      <div class="foot"><a class="live" href="/rubiks/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/rajit-2003/Rubrick_Cube_Solver" target="_blank" rel="noopener">Source →</a></div>
     </article>
     <article class="card">
-      <h3>Real-Time Whiteboard</h3>
+      <div class="card-top"><h3><a href="/whiteboard/" target="_blank" rel="noopener">Real-Time Whiteboard</a></h3><span class="live-pill"><i></i>Live</span></div>
       <p class="ctx">Apr – Aug 2024</p>
       <p class="sum">A shared drawing canvas with sign-in, built for 50+ concurrent users.</p>
       <ul class="pts">
@@ -365,7 +385,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mute);fo
         <li>JWT authentication and per-session URLs</li>
       </ul>
       <ul class="tags"><li>Node.js</li><li>Socket.IO</li><li>MongoDB</li><li>React</li><li>JWT</li></ul>
-      <div class="foot"><a href="/whiteboard/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/rajit-2003/Real_Time_WhiteBoard" target="_blank" rel="noopener">Source →</a></div>
+      <div class="foot"><a class="live" href="/whiteboard/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/rajit-2003/Real_Time_WhiteBoard" target="_blank" rel="noopener">Source →</a></div>
     </article>
   </div>
 </section>
