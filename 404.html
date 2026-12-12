@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Rajit Purviya</title>
+<script>
+  // Single-page apps hosted under this site (e.g. /algoverse/) get their deep links
+  // rewritten to /app/?/path so the app's router can restore them.
+  (function (l) {
+    var apps = ['algoverse'];
+    var parts = l.pathname.split('/');
+    if (apps.indexOf(parts[1]) !== -1 && parts.length > 2) {
+      var base = '/' + parts[1] + '/';
+      var rest = parts.slice(2).join('/').replace(/&/g, '~and~');
+      l.replace(l.protocol + '//' + l.host + base + '?/' + rest +
+        (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') + l.hash);
+    }
+  })(window.location);
+</script>
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;font:17px/1.6 system-ui,sans-serif;background:#F5F6F8;color:#141821;text-align:center;padding:24px}
+  @media (prefers-color-scheme:dark){body{background:#0E1117;color:#ECEFF4}a{color:#8C9BFF}}
+  h1{font-size:72px;margin:0;letter-spacing:-.04em}
+  a{color:#2B3FD6}
+</style>
+</head>
+<body>
+  <main><h1>404</h1><p>This page doesn’t exist.</p><p><a href="/">Back to Rajit Purviya’s portfolio</a></p></main>
+</body>
+</html>
